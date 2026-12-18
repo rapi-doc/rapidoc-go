@@ -148,6 +148,10 @@ router.Mount("/docs", rapidoc.Handler(rapidoc.Options{
 
 Go 1.22 or later. MIT.
 
+## Upgrading to v0.4.0
+
+v0.4.0 ships rapidoc 15.1.0. rapidoc 15 removed some attributes, so check your `Attributes`: `theme: "light"` and `theme: "dark"` are gone (use `color-scheme`), `mock-server-status-strategy` is written in front of the codes (`mock-server-status-code: "random:200, 500"`), `default-schema-tab: "model"` is `schema`, and `mcp: "none"` is `false`. The [v14 to v15 migration guide](https://rapidocui.com/docs/rapidoc/migration/v14-to-v15/) lists the rest. rapidoc 15.1.0 adds `try-style` (`Attributes: map[string]any{"try-style": "dialog"}` opens a request dialog from each operation's TRY button). The page and its routes are unchanged; an option that is an empty string still counts as not set.
+
 ## Upgrading to v0.3.2
 
 v0.3.2 ships rapidoc 14.1.0, which adds the `amber` theme (`Attributes: map[string]any{"theme": "amber"}`). Nothing else changes in `Attributes` or in what the page shows.
