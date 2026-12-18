@@ -51,7 +51,13 @@ func (input fixtureInput) contractOptions(t *testing.T) contractOptions {
 	case from.Path != nil:
 		options.uiPath = *from.Path
 	}
-	if len(from.Spec) > 0 && string(from.Spec) != "null" {
+	// A spec given as a JSON string is JSON text, as in core.js; the empty string counts as absent.
+	var specText string
+	if json.Unmarshal(from.Spec, &specText) == nil {
+		if specText != "" {
+			options.spec = []byte(specText)
+		}
+	} else if len(from.Spec) > 0 && string(from.Spec) != "null" {
 		options.spec = from.Spec
 	}
 	if from.Options != nil {
@@ -131,9 +137,7 @@ func TestConformanceFixtures(t *testing.T) {
 			if err != nil {
 				t.Fatal(err)
 			}
-			if html != string(expected) {
-				t.Errorf("page differs:\n--- got\n%s\n--- want\n%s", html, expected)
-			}
+			comparePages(t, html, string(expected))
 		})
 	}
 	if cases < 15 {
@@ -231,5 +235,49 @@ func TestTheBundleIsTheReleaseNamedInRapidocVersion(t *testing.T) {
 	}
 	if bundle.Files[scriptFile].Integrity == "" || bundle.CDN == "" {
 		t.Error("integration.json has no SRI hash or CDN URL for the bundle")
+	}
+}
+
+const inlineSpecOpen = `<script type="application/json" slot="rapidoc-spec">`
+
+// cutInlineSpec splits a host page into the page without its inline spec and the spec's text.
+func cutInlineSpec(page string) (rest, spec string, found bool) {
+	start := strings.Index(page, inlineSpecOpen)
+	if start < 0 {
+		return page, "", false
+	}
+	from := start + len(inlineSpecOpen)
+	end := strings.Index(page[from:], "</script>")
+	if end < 0 {
+		return page, "", false
+	}
+	return page[:from] + page[from+end:], page[from : from+end], true
+}
+
+// comparePages compares a host page as the contract says: byte for byte, except the inline spec, which is
+// compared as parsed JSON and must hold none of <, >, &, U+2028, U+2029 or a line break.
+func comparePages(t *testing.T, got, want string) {
+	t.Helper()
+	gotRest, gotSpec, gotFound := cutInlineSpec(got)
+	wantRest, wantSpec, wantFound := cutInlineSpec(want)
+	if gotRest != wantRest || gotFound != wantFound {
+		t.Errorf("page differs:\n--- got\n%s\n--- want\n%s", got, want)
+		return
+	}
+	if !gotFound {
+		return
+	}
+	if strings.ContainsAny(gotSpec, "<>&\u2028\u2029\n\r") {
+		t.Errorf("inline spec holds a character that must be escaped: %s", gotSpec)
+	}
+	var gotValue, wantValue any
+	if err := json.Unmarshal([]byte(gotSpec), &gotValue); err != nil {
+		t.Fatalf("inline spec is not JSON: %v", err)
+	}
+	if err := json.Unmarshal([]byte(wantSpec), &wantValue); err != nil {
+		t.Fatalf("expected inline spec is not JSON: %v", err)
+	}
+	if !reflect.DeepEqual(gotValue, wantValue) {
+		t.Errorf("inline spec differs:\n got %s\nwant %s", gotSpec, wantSpec)
 	}
 }
