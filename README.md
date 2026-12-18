@@ -148,6 +148,10 @@ router.Mount("/docs", rapidoc.Handler(rapidoc.Options{
 
 Go 1.22 or later. MIT.
 
+## Upgrading to v0.4.1
+
+v0.4.1 ships rapidoc 15.2.0 in place of 15.1.0. Nothing changes in `Attributes` or in the page and its routes. The bundle has two fixes: rapidoc 15.1.1 keeps a schema property named `__proto__`, which was dropped from the schema tree and examples, and rapidoc 15.2.0 resolves relative server URLs (`./api`, path- and operation-level `servers`, `{basePath}/api`) against the address the spec is served at, as OpenAPI defines, instead of the docs page's.
+
 ## Upgrading to v0.4.0
 
 v0.4.0 ships rapidoc 15.1.0. rapidoc 15 removed some attributes, so check your `Attributes`: `theme: "light"` and `theme: "dark"` are gone (use `color-scheme`), `mock-server-status-strategy` is written in front of the codes (`mock-server-status-code: "random:200, 500"`), `default-schema-tab: "model"` is `schema`, and `mcp: "none"` is `false`. The [v14 to v15 migration guide](https://rapidocui.com/docs/rapidoc/migration/v14-to-v15/) lists the rest. rapidoc 15.1.0 adds `try-style` (`Attributes: map[string]any{"try-style": "dialog"}` opens a request dialog from each operation's TRY button). The page and its routes are unchanged; an option that is an empty string still counts as not set.
