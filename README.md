@@ -148,6 +148,10 @@ router.Mount("/docs", rapidoc.Handler(rapidoc.Options{
 
 Go 1.22 or later. MIT.
 
+## Upgrading to v0.4.2
+
+v0.4.2 ships rapidoc 15.2.1 in place of 15.2.0. Nothing changes in `Attributes` or in the page and its routes. The bundle has two fixes: an optional field written as `anyOf` (or `oneOf`) of a schema and `null`, as many generators write a nullable value, shows as that type marked nullable (`string┃null`) instead of an ANY OF block, and generated examples use the `examples` a field declares next to `anyOf`/`oneOf`, for optional fields and for unions such as an integer-or-string id.
+
 ## Upgrading to v0.4.1
 
 v0.4.1 ships rapidoc 15.2.0 in place of 15.1.0. Nothing changes in `Attributes` or in the page and its routes. The bundle has two fixes: rapidoc 15.1.1 keeps a schema property named `__proto__`, which was dropped from the schema tree and examples, and rapidoc 15.2.0 resolves relative server URLs (`./api`, path- and operation-level `servers`, `{basePath}/api`) against the address the spec is served at, as OpenAPI defines, instead of the docs page's.

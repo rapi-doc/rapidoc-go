@@ -1,25 +1,25 @@
 {
   "contract": 1,
   "name": "rapidoc",
-  "version": "15.2.0",
+  "version": "15.2.1",
   "elements": [
     "rapi-doc",
     "rapi-doc-mini",
     "oauth-receiver"
   ],
-  "cdn": "https://cdn.jsdelivr.net/npm/rapidoc@15.2.0/dist/",
+  "cdn": "https://cdn.jsdelivr.net/npm/rapidoc@15.2.1/dist/",
   "files": {
     "rapidoc-min.js": {
       "role": "script",
       "contentType": "text/javascript; charset=utf-8",
-      "bytes": 737942,
-      "integrity": "sha384-3ntOPw3GkxM8p0O/vhy2HamB8s7BYKHmRK20iMi5i74b13hPOEKGxa4ll1N+sq57"
+      "bytes": 738783,
+      "integrity": "sha384-OugHO4x1m78mldpo52ahhRkh3nbJJbXEA9Kdp//pK/n0Ps+8UAZrBLkw25Pf0rti"
     },
     "rapidoc-min.js.LICENSE.txt": {
       "role": "license",
       "contentType": "text/plain; charset=utf-8",
       "bytes": 19073,
-      "integrity": "sha384-PwiKIwbdspUJXOn25ShohN6FuFh7LqqiS7mTg1B7U89Z64dgM60L4T/hjKfJRvkr"
+      "integrity": "sha384-B2HKIPXL8sKLqeqYwg2S0RvvNfCs5YkwFxIPAoPfBgKUQ4ulT5cUbNfKHHn0M9yS"
     },
     "oauth-receiver.html": {
       "role": "oauth-receiver",
@@ -31,13 +31,13 @@
       "role": "flow-script",
       "contentType": "text/javascript; charset=utf-8",
       "bytes": 320549,
-      "integrity": "sha384-xm3sUGwLHc+otIHgpE+r4Q8s081n6C764RXVgPfxXLat/N5Hyt+fj6ipkqwSvXIE"
+      "integrity": "sha384-Vrys6BJJ8Xo+9ucs/XyNiH2EMhAvwDiauYR1NXBZaCnJaksEaPsPK8qdZMyAdHZf"
     },
     "rapidoc-flow-min.js.LICENSE.txt": {
       "role": "flow-license",
       "contentType": "text/plain; charset=utf-8",
       "bytes": 8628,
-      "integrity": "sha384-7AQLPAYbLk6zt/F6o0Z3FrM6bEHyNGUzPC7OcGENwEU5M/v+tqyKqDFFtFV76IfW"
+      "integrity": "sha384-H5P+TxQkJFlDbfn0Pjn3zBVZI/CRplPs9W30ygcKgzK2iv8dskMLPi/cSTA/90cn"
     }
   }
 }
