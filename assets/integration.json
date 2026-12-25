@@ -1,25 +1,25 @@
 {
   "contract": 1,
   "name": "rapidoc",
-  "version": "15.2.1",
+  "version": "16.0.0",
   "elements": [
     "rapi-doc",
     "rapi-doc-mini",
     "oauth-receiver"
   ],
-  "cdn": "https://cdn.jsdelivr.net/npm/rapidoc@15.2.1/dist/",
+  "cdn": "https://cdn.jsdelivr.net/npm/rapidoc@16.0.0/dist/",
   "files": {
     "rapidoc-min.js": {
       "role": "script",
       "contentType": "text/javascript; charset=utf-8",
-      "bytes": 738783,
-      "integrity": "sha384-OugHO4x1m78mldpo52ahhRkh3nbJJbXEA9Kdp//pK/n0Ps+8UAZrBLkw25Pf0rti"
+      "bytes": 776048,
+      "integrity": "sha384-n5DDSxfGH5DG3mlVbNlOFl6T9e32fNqL4ONUYnxFmYH9lpVCfMWnb3usBlCUoaxX"
     },
     "rapidoc-min.js.LICENSE.txt": {
       "role": "license",
       "contentType": "text/plain; charset=utf-8",
-      "bytes": 19073,
-      "integrity": "sha384-B2HKIPXL8sKLqeqYwg2S0RvvNfCs5YkwFxIPAoPfBgKUQ4ulT5cUbNfKHHn0M9yS"
+      "bytes": 19075,
+      "integrity": "sha384-RdanmnS/NxsriMIfVzRuXcNW0o4dRSw8HhFr/AgvtlY/ynJd3IzMBbOFmwddCUmQ"
     },
     "oauth-receiver.html": {
       "role": "oauth-receiver",
@@ -30,14 +30,14 @@
     "rapidoc-flow-min.js": {
       "role": "flow-script",
       "contentType": "text/javascript; charset=utf-8",
-      "bytes": 320549,
-      "integrity": "sha384-Vrys6BJJ8Xo+9ucs/XyNiH2EMhAvwDiauYR1NXBZaCnJaksEaPsPK8qdZMyAdHZf"
+      "bytes": 358883,
+      "integrity": "sha384-GzQqMmOgmsF5TudK8uvdvNxBWaVkM7RJC9wvydYpVBG7rjCVDCrFRr63iVbAU7AE"
     },
     "rapidoc-flow-min.js.LICENSE.txt": {
       "role": "flow-license",
       "contentType": "text/plain; charset=utf-8",
       "bytes": 8628,
-      "integrity": "sha384-H5P+TxQkJFlDbfn0Pjn3zBVZI/CRplPs9W30ygcKgzK2iv8dskMLPi/cSTA/90cn"
+      "integrity": "sha384-JSwUcZR6U3ynUZNgfcJJIGCwu5ImxYlZqSk2X5IotP8TSUY5V6iHF0XacXO+eQgf"
     }
   }
 }

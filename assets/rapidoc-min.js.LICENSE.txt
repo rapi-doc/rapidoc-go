@@ -1,19 +1,19 @@
-Third-party software bundled in rapidoc-min.js (rapidoc 15.2.1)
+Third-party software bundled in rapidoc-min.js (rapidoc 16.0.0)
 ===============================================================
 
 rapidoc-min.js contains code from the packages below. Their licenses require their
 copyright and license notices to accompany the code; they follow in full.
 
 - @lit/reactive-element 2.1.2 (BSD-3-Clause)
-- @scalar/helpers 0.17.1 (MIT)
-- @scalar/json-magic 0.19.0 (MIT)
-- @scalar/openapi-parser 0.29.21 (MIT)
-- @scalar/openapi-upgrader 0.4.8 (MIT)
+- @scalar/helpers 0.21.5 (MIT)
+- @scalar/json-magic 0.24.7 (MIT)
+- @scalar/openapi-parser 0.29.38 (MIT)
+- @scalar/openapi-upgrader 0.5.10 (MIT)
 - github-slugger 2.0.0 (ISC)
 - lit 3.3.3 (BSD-3-Clause)
 - lit-element 4.2.2 (BSD-3-Clause)
 - lit-html 3.3.3 (BSD-3-Clause)
-- marked 18.2.0 (MIT)
+- marked 18.4.4 (MIT)
 - microlighter 2.2.0 (MIT)
 - yaml 2.9.1 (ISC)
 
@@ -54,7 +54,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ========================================================================
 
-@scalar/helpers 0.17.1
+@scalar/helpers 0.21.5
 License: MIT
 https://github.com/scalar/scalar
 ------------------------------------------------------------------------
@@ -82,7 +82,7 @@ SOFTWARE.
 
 ========================================================================
 
-@scalar/json-magic 0.19.0
+@scalar/json-magic 0.24.7
 License: MIT
 https://github.com/scalar/scalar
 ------------------------------------------------------------------------
@@ -110,7 +110,7 @@ SOFTWARE.
 
 ========================================================================
 
-@scalar/openapi-parser 0.29.21
+@scalar/openapi-parser 0.29.38
 License: MIT
 https://github.com/scalar/scalar
 ------------------------------------------------------------------------
@@ -138,7 +138,7 @@ SOFTWARE.
 
 ========================================================================
 
-@scalar/openapi-upgrader 0.4.8
+@scalar/openapi-upgrader 0.5.10
 License: MIT
 https://github.com/scalar/scalar
 ------------------------------------------------------------------------
@@ -283,7 +283,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ========================================================================
 
-marked 18.2.0
+marked 18.4.4
 License: MIT
 https://marked.js.org
 ------------------------------------------------------------------------
